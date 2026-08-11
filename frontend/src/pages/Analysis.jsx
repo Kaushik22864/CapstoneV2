@@ -118,7 +118,7 @@ function Analysis() {
                 />
               </div>
               <div className="analysis-top-icons">
-                <div className="analysis-notification">
+                {/* <div className="analysis-notification">
                   <svg
                     width="24"
                     height="24"
@@ -146,8 +146,8 @@ function Analysis() {
                       strokeLinejoin="round"
                     />
                   </svg>
-                </div>
-                <div className="analysis-profile">
+                </div> */}
+                <a href="/settings"><div className="analysis-profile">
                   <svg
                     width="30"
                     height="30"
@@ -160,7 +160,7 @@ function Analysis() {
                       fill="black"
                     />
                   </svg>
-                </div>
+                </div></a>
               </div>
             </div>
 
